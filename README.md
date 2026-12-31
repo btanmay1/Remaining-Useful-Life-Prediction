@@ -6,13 +6,7 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-    D[Temperature, voltage,<br/>current per cycle] --> W[Last 5 cycles]
-    W --> L1[LSTM 64]
-    L1 --> L2[LSTM 32]
-    L2 --> O([Cycles left])
-```
+<p align="center"><img src="docs/diagrams/how-it-works.png" alt="How it works: Temperature, voltage, current per cycle, Last 5 cycles, LSTM 64, LSTM 32, Cycles left" width="784"></p>
 
 An LSTM is a neural network that reads values in order, so it can learn how a battery fades over time.
 

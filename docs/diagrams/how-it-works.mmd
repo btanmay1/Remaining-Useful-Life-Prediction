@@ -1,0 +1,5 @@
+flowchart LR
+    D[Temperature, voltage,<br/>current per cycle] --> W[Last 5 cycles]
+    W --> L1[LSTM 64]
+    L1 --> L2[LSTM 32]
+    L2 --> O([Cycles left])
